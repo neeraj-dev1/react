@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  
+}
+
+.ParentBox{
+  padding: 20px;
+  display: wrap
+}
+
+.Box1{
+  width: 250px;
+  padding: 20px;
+  border: 1px solid grey;
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.Box1 button{
+  width: 180px;
+  padding: 10px 20px;
+  background-color: blue;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  margin: 5px;
+
+}
+
+.Box1 img{
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+

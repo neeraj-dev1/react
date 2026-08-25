@@ -1,0 +1,39 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.counter{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  
+}
+
+h1{
+  align-items: center;
+  display: flex;
+  background-color: gray;
+  height: 100px;
+  width: fit-content;
+  padding: 80px;
+  margin-bottom: 20px;
+  font-size: 50px;
+}
+
+button{
+  flex-wrap: wrap;
+  height: 100px;
+  width: 120px;
+  
+  padding: 20px;
+  font-weight: bold;
+}
